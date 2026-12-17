@@ -58,3 +58,6 @@ direction. Planned reporting:
 - FOV reverses significantly in GPT-5.6: the late header is *less* persuasive.
 
 GPT-5.6 Sol is reported under its own name, as a late substitute for the planned GPT-6 (D2a; note 2026-12-17).
+
+## Correction (2026-12-17)
+The C3 header-first numbers above (and C3a in the decision table) are not header-first: in this API run the header-only turn also carried the image. See note_correction_header_first_C3_2026-12-17.md. The primary endpoint and the other secondary results are unaffected.
