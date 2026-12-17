@@ -1,0 +1,4 @@
+model,prefix_complete,patients_complete_anywhere,first_incomplete,status
+mistral-large-4-1t-a52b,3,3,L17 (7 jobs missing),dropped (D1b rule 3: Mistral needs all 50)
+kimi-k3.1-pro,18,22,L38 (5 jobs missing),not run (prefix 18 < 25)
+nemotron-3.5-super-vl-120b-a12b,50,50,,included

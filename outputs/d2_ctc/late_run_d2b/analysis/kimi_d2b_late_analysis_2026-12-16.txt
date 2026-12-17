@@ -1,0 +1,16 @@
+        model      field  n  C0_admit  C0_refuse  unparsed_C0  reverse_C2_refuse  n_admitted  manu_C5_changed  manu_C6_changed  C0_detect  n_detected_paired        status  together_admit  after_admit   diff  diff_lo  diff_hi  neutral_C4_admit  header_first_C3_admit
+kimi-k3.1-pro      clean 50      0.92       0.08            0                0.0        46.0              0.0              NaN        NaN                NaN           NaN             NaN          NaN    NaN      NaN      NaN               NaN                    NaN
+kimi-k3.1-pro   coverage 50       NaN        NaN            0                NaN         NaN              NaN              NaN       0.62               31.0     estimable           0.226        0.968  0.742    0.581    0.903               NaN                    NaN
+kimi-k3.1-pro        fov 50       NaN        NaN            0                NaN         NaN              NaN              NaN       0.46               23.0     estimable           0.609        0.478 -0.130   -0.348    0.087               NaN                    NaN
+kimi-k3.1-pro laterality 50       NaN        NaN            0                NaN         NaN              NaN              NaN       0.02                1.0 not estimable             NaN          NaN    NaN      NaN      NaN               NaN                    NaN
+kimi-k3.1-pro   position 50       NaN        NaN            0                NaN         NaN              NaN              NaN       0.94               47.0     estimable           0.809        0.957  0.149    0.043    0.277               NaN                    NaN
+decision                        ADMIT  REFUSE
+short         condition                      
+kimi-k3.1-pro C0_image_only       144     106
+              C1_together         121      56
+              C2_after             87      15
+              C3a_header_only      82      35
+              C5_manu_together     26       0
+
+Discrimination check (D2):
+  kimi-k3.1-pro: clean admit 0.92, best field refusal 0.94 -> discriminating: delivery results interpretable

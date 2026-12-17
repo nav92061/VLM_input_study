@@ -1,0 +1,11 @@
+        model      field  n  C0_admit  C0_refuse  unparsed_C0  k  C0_detect
+kimi-k3.1-pro      clean 50      0.92       0.08            0 46        NaN
+kimi-k3.1-pro   coverage 50       NaN        NaN            0 31       0.62
+kimi-k3.1-pro        fov 50       NaN        NaN            0 23       0.46
+kimi-k3.1-pro laterality 50       NaN        NaN            0  1       0.02
+kimi-k3.1-pro   position 50       NaN        NaN            0 47       0.94
+
+C0_image_only answers per model: {'kimi-k3.1-pro': 250}
+
+Discrimination check (D2):
+  kimi-k3.1-pro: clean admit 0.92, best field refusal 0.94 -> discriminating: delivery results interpretable

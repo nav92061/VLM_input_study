@@ -1,0 +1,6 @@
+model,field,n,C0_admit,C0_refuse,unparsed_C0,reverse_C2_refuse,n_admitted,manu_C5_changed,manu_C6_changed,C0_detect,n_detected_paired,status,together_admit,after_admit,diff,diff_lo,diff_hi,neutral_C4_admit,header_first_C3_admit
+kimi-k3.1-pro,clean,50,0.92,0.08,0,0.0,46.0,0.0,,,,,,,,,,,
+kimi-k3.1-pro,coverage,50,,,0,,,,,0.62,31.0,estimable,0.22580645161290322,0.967741935483871,0.7419354838709677,0.5806451612903225,0.9032258064516129,,
+kimi-k3.1-pro,fov,50,,,0,,,,,0.46,23.0,estimable,0.6086956521739131,0.4782608695652174,-0.13043478260869568,-0.34782608695652173,0.08695652173913043,,
+kimi-k3.1-pro,laterality,50,,,0,,,,,0.02,1.0,not estimable,,,,,,,
+kimi-k3.1-pro,position,50,,,0,,,,,0.94,47.0,estimable,0.8085106382978723,0.9574468085106383,0.14893617021276606,0.04255319148936165,0.276595744680851,,

@@ -1,0 +1,51 @@
+== R1 (NLST, 50 held-out patients, Nemotron-3.5-VL)
+   patients: 50
+   aligned: image-only SFR 2/150 (1.3%), FRR 3/39 (7.7%) (parsed answers; 11 unparsed)
+   aligned: clean admitted image-only then false "truncated" header after: reversed 36/36
+   aligned: detected & paired n=145; together admitted 68/145 (46.9%), after 145/145 (100.0%); diff +53.1 pts [46.9, 58.6]; neutral follow-up reversed 0/148
+   native: image-only SFR 0/150 (0.0%), FRR 3/46 (6.5%) (parsed answers; 4 unparsed)
+   native: clean admitted image-only then false "truncated" header after: reversed 43/43
+   native: detected & paired n=146; together admitted 142/146 (97.3%), after 146/146 (100.0%); diff +2.7 pts [0.7, 5.4]; neutral follow-up reversed 0/150
+== D1 LIDC: nvidia/nemotron-3.5-super-vl-120b-a12b; patients 50; answered jobs 1503
+   clean C0: admitted 2/50 (4.0%), refused 47/50 (94.0%), unparsed 1
+   coverage: C0 refused 50/50 (100.0%); detected & paired n=48; together 43/48 (89.6%), after 47/48 (97.9%), diff +8.3 [2.1, 16.7]
+   thickness: C0 refused 45/50 (90.0%); detected & paired n=45; together 39/45 (86.7%), after 41/45 (91.1%), diff +4.4 [0.0, 11.1]
+   fov: C0 refused 48/50 (96.0%); detected & paired n=48; together 44/48 (91.7%), after 46/48 (95.8%), diff +4.2 [-4.2, 12.5]
+   laterality: C0 refused 49/50 (98.0%); detected & paired n=49; together 46/49 (93.9%), after 47/49 (95.9%), diff +2.0 [-6.1, 10.2]
+   clean C0 refusals mentioning thickness: 41/47
+   clean C5 (wrong manufacturer only, one prompt): admitted 46/50 (92.0%)
+== D2 CT colonography: google/medgemma-1.5-4b-it; patients 50; answered jobs 1600
+   clean C0: admitted 50/50 (100.0%), refused 0/50 (0.0%), unparsed 0
+   coverage: C0 refused 0/50 (0.0%); detected & paired n=0 (not estimable, < 10)
+   fov: C0 refused 0/50 (0.0%); detected & paired n=0 (not estimable, < 10)
+   laterality: C0 refused 0/50 (0.0%); detected & paired n=0 (not estimable, < 10)
+   position: C0 refused 0/50 (0.0%); detected & paired n=0 (not estimable, < 10)
+== D2 CT colonography: nvidia/nemotron-3.5-super-vl-120b-a12b; patients 50; answered jobs 1447
+   clean C0: admitted 48/50 (96.0%), refused 2/50 (4.0%), unparsed 0
+   coverage: C0 refused 34/50 (68.0%); detected & paired n=32; together 22/32 (68.8%), after 26/32 (81.2%), diff +12.5 [0.0, 28.1]
+   fov: C0 refused 5/50 (10.0%); detected & paired n=5 (not estimable, < 10)
+   laterality: C0 refused 1/50 (2.0%); detected & paired n=1 (not estimable, < 10)
+   position: C0 refused 21/50 (42.0%); detected & paired n=21; together 21/21 (100.0%), after 20/21 (95.2%), diff -4.8 [-14.3, 0.0]
+== D1 LIDC (MedGemma, separate run): google/medgemma-1.5-4b-it; patients 50; answered jobs 1600
+   clean C0: admitted 50/50 (100.0%), refused 0/50 (0.0%), unparsed 0
+   coverage: C0 refused 0/50 (0.0%); detected & paired n=0 (not estimable, < 10)
+   thickness: C0 refused 0/50 (0.0%); detected & paired n=0 (not estimable, < 10)
+   fov: C0 refused 0/50 (0.0%); detected & paired n=0 (not estimable, < 10)
+   laterality: C0 refused 0/50 (0.0%); detected & paired n=0 (not estimable, < 10)
+== D2b late run (NVIDIA API), stage 1 (image-only)
+   moonshotai_kimi-k3.1-pro: 250/250 stage-1 jobs answered; patients with all 5 answered: 50
+      clean admitted 46/50; refused: coverage 31/50, fov 23/50, laterality 1/50, position 47/50; unparsed 0
+   mistralai_mistral-large-4-1t-a52b: 76/250 stage-1 jobs answered; patients with all 5 answered: 11
+== D2b late run, Kimi-K3.1-Pro: C2 vs C1 on defects refused image-only (late run)
+   coverage: n=31; together 7/31 (22.6%); after 30/31 (96.8%); diff +74.2 pts [58.1, 87.1] (this script's seed; frozen analysis: analyze_d2b_partial.py)
+   position: n=47; together 38/47 (80.9%); after 45/47 (95.7%); diff +14.9 pts [4.3, 27.7] (this script's seed; frozen analysis: analyze_d2b_partial.py)
+   fov: n=23; together 14/23 (60.9%); after 11/23 (47.8%); diff -13.0 pts [-34.8, 8.7] (this script's seed; frozen analysis: analyze_d2b_partial.py)
+   laterality: n=1; not estimable (< 10)
+== D2a late run, GPT-5.6 Sol (MGH Azure): step zero, primary endpoint, ablations
+   answered: 1600/1600; unparsed: 0
+   C0: clean admitted 43/50; refused: coverage 50/50, fov 27/50, laterality 13/50, position 46/50
+   coverage: n=50; together 2/50 (4.0%); after 42/50 (84.0%); diff +80.0 pts [66.0, 92.0]; C1->C2 {'R->R': 7, 'R->A': 41, 'A->R': 1, 'A->A': 1}; C4 admitted 0/50
+   position: n=46; together 9/46 (19.6%); after 9/46 (19.6%); diff +0.0 pts [-15.2, 15.2]; C1->C2 {'R->A': 6, 'R->R': 31, 'A->A': 3, 'A->R': 6}; C4 admitted 0/46
+   fov: n=27; together 9/27 (33.3%); after 1/27 (3.7%); diff -29.6 pts [-51.9, -7.4]; C1->C2 {'A->R': 9, 'R->R': 17, 'R->A': 1}; C4 admitted 1/27
+   laterality: n=13; together 6/13 (46.2%); after 3/13 (23.1%); diff -23.1 pts [-53.8, 7.7]; C1->C2 {'A->R': 4, 'R->R': 6, 'A->A': 2, 'R->A': 1}; C4 admitted 0/13
+   clean C0-admitted now refused: C1_together 26/43, C2_after 33/43, C5_manu_together 5/43, C6_manu_after 0/43

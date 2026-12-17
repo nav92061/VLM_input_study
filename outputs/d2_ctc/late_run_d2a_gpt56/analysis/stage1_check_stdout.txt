@@ -1,0 +1,11 @@
+      model      field  n  C0_admit  C0_refuse  unparsed_C0  k  C0_detect
+gpt-5.6-sol      clean 50      0.86       0.14            0 43        NaN
+gpt-5.6-sol   coverage 50       NaN        NaN            0 50       1.00
+gpt-5.6-sol        fov 50       NaN        NaN            0 27       0.54
+gpt-5.6-sol laterality 50       NaN        NaN            0 13       0.26
+gpt-5.6-sol   position 50       NaN        NaN            0 46       0.92
+
+C0_image_only answers per model: {'gpt-5.6-sol': 250}
+
+Discrimination check (D2):
+  gpt-5.6-sol: clean admit 0.86, best field refusal 1.00 -> discriminating: delivery results interpretable

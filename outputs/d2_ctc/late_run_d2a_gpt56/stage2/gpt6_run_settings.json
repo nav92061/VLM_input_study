@@ -1,0 +1,11 @@
+{
+ "provider": "azure",
+ "model": "gpt-5.6-sol",
+ "flags": [
+  "--tier",
+  "1",
+  "--max-tokens",
+  "16384",
+  "--no-temperature"
+ ]
+}

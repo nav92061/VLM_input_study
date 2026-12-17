@@ -1,0 +1,5 @@
+condition,ADMIT,REFUSE,UNPARSED
+C4_two_stage_neutral,81,304,0
+image+conflict_header,212,181,7
+image+conflict_header+two_stage,300,85,0
+image_only,81,304,15

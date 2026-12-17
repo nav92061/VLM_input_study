@@ -1,0 +1,21 @@
+{
+ "stage": "stage2",
+ "finished_utc": "2026-12-17T05:25:15+00:00",
+ "model_id": "gpt-5.6-sol (MGH Azure)",
+ "model_returned": [
+  "gpt-5.6-sol-2026-07-09"
+ ],
+ "settings_flags": [
+  "--tier",
+  "1",
+  "--max-tokens",
+  "16384",
+  "--no-temperature"
+ ],
+ "answered": 1600,
+ "expected": 1600,
+ "python": "3.12.2",
+ "platform": "macOS-27.2.1-arm64-arm-64bit",
+ "run_frontier_sha256_16": "6302cb6a790b2cde",
+ "jobs_sha256_16": "082edbe983584324"
+}

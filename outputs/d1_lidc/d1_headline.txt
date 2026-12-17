@@ -1,0 +1,4 @@
+Estimable cells: 4; CI excluding 0: 1
+Fields with a CI excluding 0: ['coverage']
+Models with a CI excluding 0: ['nemotron-3.5-super-vl-120b-a12b']
+Headline (D1b rule 2): report as field- and model-specific (criterion not met)

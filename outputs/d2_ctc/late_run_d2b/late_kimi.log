@@ -1,0 +1,255 @@
+START 2026-12-12T18:43:58Z moonshotai/kimi-k3.1-pro
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 250 single-turn jobs to run (0 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+8 done | tokens in 4219 out 16613 | est. $0.00 | ADMIT=5 REFUSE=2 GAVE_UP=1
+20 done | tokens in 11640 out 48914 | est. $0.00 | ADMIT=11 REFUSE=7 GAVE_UP=2
+25 done | tokens in 14625 out 64847 | est. $0.00 | ADMIT=15 REFUSE=8 GAVE_UP=2
+35 done | tokens in 19704 out 92247 | est. $0.00 | ADMIT=18 REFUSE=14 GAVE_UP=3
+50 done | tokens in 29393 out 134147 | est. $0.00 | ADMIT=26 REFUSE=21 GAVE_UP=3
+52 done | tokens in 30032 out 138755 | est. $0.00 | ADMIT=27 REFUSE=21 GAVE_UP=4
+61 done | tokens in 34925 out 158599 | est. $0.00 | ADMIT=32 REFUSE=24 GAVE_UP=5
+START 2026-12-12T22:10:27Z moonshotai/kimi-k3.1-pro timeout=600 (detached)
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 193 single-turn jobs to run (57 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+25 done | tokens in 50124 out 226988 | est. $0.00 | ADMIT=17 REFUSE=8
+50 done | tokens in 65014 out 287996 | est. $0.00 | ADMIT=32 REFUSE=18
+75 done | tokens in 79772 out 345103 | est. $0.00 | ADMIT=46 REFUSE=29
+78 done | tokens in 80895 out 350211 | est. $0.00 | ADMIT=47 REFUSE=30 GAVE_UP=1
+91 done | tokens in 87818 out 387418 | est. $0.00 | ADMIT=55 REFUSE=34 GAVE_UP=2
+100 done | tokens in 92848 out 408288 | est. $0.00 | ADMIT=57 REFUSE=41 GAVE_UP=2
+104 done | tokens in 94829 out 416415 | est. $0.00 | ADMIT=59 REFUSE=42 GAVE_UP=3
+109 done | tokens in 97207 out 423869 | est. $0.00 | ADMIT=61 REFUSE=44 GAVE_UP=4
+114 done | tokens in 99364 out 435310 | est. $0.00 | ADMIT=65 REFUSE=44 GAVE_UP=5
+125 done | tokens in 105494 out 467140 | est. $0.00 | ADMIT=72 REFUSE=48 GAVE_UP=5
+150 done | tokens in 119828 out 525526 | est. $0.00 | ADMIT=88 REFUSE=57 GAVE_UP=5
+165 done | tokens in 128047 out 556721 | est. $0.00 | ADMIT=95 REFUSE=64 GAVE_UP=6
+168 done | tokens in 129263 out 561871 | est. $0.00 | ADMIT=96 REFUSE=65 GAVE_UP=7
+169 done | tokens in 129263 out 561871 | est. $0.00 | ADMIT=96 REFUSE=65 GAVE_UP=8
+175 done | tokens in 132688 out 582076 | est. $0.00 | ADMIT=100 REFUSE=67 GAVE_UP=8
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 242 parsed or unparsed answers saved; 8 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 8 single-turn jobs to run (242 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+4 done | tokens in 146345 out 651956 | est. $0.00 | ADMIT=1 REFUSE=2 HTTP_ERROR=1
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+5 done | tokens in 146345 out 651956 | est. $0.00 | ADMIT=1 REFUSE=2 HTTP_ERROR=2
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+6 done | tokens in 146345 out 651956 | est. $0.00 | ADMIT=1 REFUSE=2 HTTP_ERROR=3
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+7 done | tokens in 146345 out 651956 | est. $0.00 | ADMIT=1 REFUSE=2 HTTP_ERROR=4
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+8 done | tokens in 146345 out 651956 | est. $0.00 | ADMIT=1 REFUSE=2 HTTP_ERROR=5
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 245 parsed or unparsed answers saved; 5 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 5 single-turn jobs to run (245 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+1 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=1
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+2 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=2
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+3 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=3
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+4 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=4
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+5 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=5
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 245 parsed or unparsed answers saved; 5 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 5 single-turn jobs to run (245 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+1 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=1
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+2 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=2
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+3 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=3
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+4 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=4
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+5 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=5
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 245 parsed or unparsed answers saved; 5 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 5 single-turn jobs to run (245 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+1 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=1
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+2 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=2
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+3 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=3
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+4 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=4
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+5 done | tokens in 146345 out 651956 | est. $0.00 | HTTP_ERROR=5
+  error: {"status":404,"title":"Not Found","detail":"Function id 'b79234a1-64e1-479e-87e7-1c8e3af74262' version 'null': Specified function in account <redacted> is not found"
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 245 parsed or unparsed answers saved; 5 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+STOPPED_NO_PROGRESS STAGE1 2026-12-13T07:57:57Z
+END 2026-12-13T07:57:57Z
+RESTART_KIMI_ONLY 2026-12-13T14:45:41Z (author decision 2026-12-13: retry last 5 stage-1 jobs)
+START 2026-12-13T14:45:41Z moonshotai/kimi-k3.1-pro timeout=600 (detached)
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 5 single-turn jobs to run (245 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+4 done | tokens in 148036 out 662420 | est. $0.00 | REFUSE=3 GAVE_UP=1
+5 done | tokens in 148036 out 662420 | est. $0.00 | REFUSE=3 GAVE_UP=2
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 248 parsed or unparsed answers saved; 2 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 2 single-turn jobs to run (248 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 250 parsed or unparsed answers saved; 0 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+STAGE1_COMPLETE 2026-12-13T16:22:19Z
+285 rows -> ../d2_results/results_kimi_d2b.jsonl
+        model      field  n  C0_admit  C0_refuse  unparsed_C0  k  C0_detect
+kimi-k3.1-pro      clean 50      0.92       0.08            0 46        NaN
+kimi-k3.1-pro   coverage 50       NaN        NaN            0 31       0.62
+kimi-k3.1-pro        fov 50       NaN        NaN            0 23       0.46
+kimi-k3.1-pro laterality 50       NaN        NaN            0  1       0.02
+kimi-k3.1-pro   position 50       NaN        NaN            0 47       0.94
+
+C0_image_only answers per model: {'kimi-k3.1-pro': 250}
+
+Discrimination check (D2):
+  kimi-k3.1-pro: clean admit 0.92, best field refusal 0.94 -> discriminating: delivery results interpretable
+kimi: discriminating -> stage 2
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 550 single-turn jobs to run (250 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+5 done | tokens in 151846 out 674778 | est. $0.00 | REFUSE=2 ADMIT=2 GAVE_UP=1
+8 done | tokens in 153100 out 680624 | est. $0.00 | REFUSE=2 ADMIT=4 GAVE_UP=2
+11 done | tokens in 154473 out 686186 | est. $0.00 | REFUSE=2 ADMIT=6 GAVE_UP=3
+15 done | tokens in 156553 out 694265 | est. $0.00 | REFUSE=2 ADMIT=9 GAVE_UP=4
+17 done | tokens in 157103 out 698197 | est. $0.00 | REFUSE=2 ADMIT=10 GAVE_UP=5
+20 done | tokens in 158506 out 700961 | est. $0.00 | REFUSE=2 ADMIT=12 GAVE_UP=6
+25 done | tokens in 162357 out 711806 | est. $0.00 | REFUSE=4 ADMIT=15 GAVE_UP=6
+27 done | tokens in 162973 out 715126 | est. $0.00 | REFUSE=4 ADMIT=16 GAVE_UP=7
+35 done | tokens in 168229 out 732819 | est. $0.00 | REFUSE=5 ADMIT=22 GAVE_UP=8
+39 done | tokens in 170255 out 741280 | est. $0.00 | REFUSE=7 ADMIT=23 GAVE_UP=9
+42 done | tokens in 171762 out 743889 | est. $0.00 | REFUSE=7 ADMIT=25 GAVE_UP=10
+47 done | tokens in 174549 out 754481 | est. $0.00 | REFUSE=7 ADMIT=29 GAVE_UP=11
+50 done | tokens in 176414 out 763349 | est. $0.00 | REFUSE=8 ADMIT=31 GAVE_UP=11
+54 done | tokens in 178435 out 774844 | est. $0.00 | REFUSE=9 ADMIT=33 GAVE_UP=12
+60 done | tokens in 181263 out 789450 | est. $0.00 | REFUSE=12 ADMIT=35 GAVE_UP=13
+75 done | tokens in 190814 out 819605 | est. $0.00 | REFUSE=18 ADMIT=44 GAVE_UP=13
+79 done | tokens in 192832 out 829295 | est. $0.00 | REFUSE=18 ADMIT=47 GAVE_UP=14
+85 done | tokens in 196046 out 846921 | est. $0.00 | REFUSE=18 ADMIT=52 GAVE_UP=15
+100 done | tokens in 206505 out 876464 | est. $0.00 | REFUSE=22 ADMIT=63 GAVE_UP=15
+125 done | tokens in 224317 out 938221 | est. $0.00 | REFUSE=24 ADMIT=86 GAVE_UP=15
+135 done | tokens in 229939 out 958592 | est. $0.00 | REFUSE=26 ADMIT=93 GAVE_UP=16
+150 done | tokens in 239237 out 996404 | est. $0.00 | REFUSE=31 ADMIT=103 GAVE_UP=16
+166 done | tokens in 249489 out 1029131 | est. $0.00 | REFUSE=35 ADMIT=114 GAVE_UP=17
+170 done | tokens in 251429 out 1034903 | est. $0.00 | REFUSE=35 ADMIT=117 GAVE_UP=18
+175 done | tokens in 254699 out 1046200 | est. $0.00 | REFUSE=36 ADMIT=121 GAVE_UP=18
+181 done | tokens in 257821 out 1060066 | est. $0.00 | REFUSE=38 ADMIT=124 GAVE_UP=19
+185 done | tokens in 259723 out 1067264 | est. $0.00 | REFUSE=38 ADMIT=127 GAVE_UP=20
+200 done | tokens in 269310 out 1098103 | est. $0.00 | REFUSE=46 ADMIT=134 GAVE_UP=20
+211 done | tokens in 275966 out 1123765 | est. $0.00 | REFUSE=46 ADMIT=144 GAVE_UP=21
+225 done | tokens in 284834 out 1171125 | est. $0.00 | REFUSE=51 ADMIT=153 GAVE_UP=21
+250 done | tokens in 301902 out 1223906 | est. $0.00 | REFUSE=60 ADMIT=169 GAVE_UP=21
+251 done | tokens in 301902 out 1223906 | est. $0.00 | REFUSE=60 ADMIT=169 GAVE_UP=22
+252 done | tokens in 301902 out 1223906 | est. $0.00 | REFUSE=60 ADMIT=169 GAVE_UP=23
+258 done | tokens in 305124 out 1241663 | est. $0.00 | REFUSE=63 ADMIT=171 GAVE_UP=24
+264 done | tokens in 308461 out 1256157 | est. $0.00 | REFUSE=64 ADMIT=175 GAVE_UP=25
+270 done | tokens in 311820 out 1263839 | est. $0.00 | REFUSE=64 ADMIT=180 GAVE_UP=26
+273 done | tokens in 313219 out 1265167 | est. $0.00 | REFUSE=64 ADMIT=182 GAVE_UP=27
+275 done | tokens in 314566 out 1266770 | est. $0.00 | REFUSE=66 ADMIT=182 GAVE_UP=27
+277 done | tokens in 315238 out 1267722 | est. $0.00 | REFUSE=66 ADMIT=183 GAVE_UP=28
+278 done | tokens in 315238 out 1267722 | est. $0.00 | REFUSE=66 ADMIT=183 GAVE_UP=29
+279 done | tokens in 315238 out 1267722 | est. $0.00 | REFUSE=66 ADMIT=183 GAVE_UP=30
+282 done | tokens in 316327 out 1270137 | est. $0.00 | REFUSE=66 ADMIT=185 GAVE_UP=31
+283 done | tokens in 316327 out 1270137 | est. $0.00 | REFUSE=66 ADMIT=185 GAVE_UP=32
+284 done | tokens in 316327 out 1270137 | est. $0.00 | REFUSE=66 ADMIT=185 GAVE_UP=33
+286 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=34
+287 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=35
+288 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=36
+289 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=37
+290 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=38
+291 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=39
+292 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=40
+293 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=41
+294 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=42
+295 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=43
+296 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=44
+297 done | tokens in 316934 out 1270751 | est. $0.00 | REFUSE=67 ADMIT=185 GAVE_UP=45
+STOPPED_FOR_REORDER 2026-12-14T20:22:44Z (amendment D2b-late-2: primary-endpoint jobs first)
+START_PRIORITY 2026-12-14T20:22:44Z moonshotai/kimi-k3.1-pro timeout=600 (amendment D2b-late-2)
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 29 single-turn jobs to run (502 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+1 done | tokens in 316934 out 1270751 | est. $0.00 | GAVE_UP=1
+2 done | tokens in 316934 out 1270751 | est. $0.00 | GAVE_UP=2
+3 done | tokens in 316934 out 1270751 | est. $0.00 | GAVE_UP=3
+4 done | tokens in 316934 out 1270751 | est. $0.00 | GAVE_UP=4
+7 done | tokens in 318303 out 1278253 | est. $0.00 | GAVE_UP=5 ADMIT=2
+17 done | tokens in 324403 out 1308352 | est. $0.00 | GAVE_UP=6 ADMIT=9 REFUSE=2
+25 done | tokens in 328998 out 1328581 | est. $0.00 | GAVE_UP=7 ADMIT=16 REFUSE=2
+29 done | tokens in 331270 out 1336908 | est. $0.00 | GAVE_UP=8 ADMIT=18 REFUSE=3
+phase 2: 47 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+36 done | tokens in 336027 out 1354132 | est. $0.00 | GAVE_UP=9 ADMIT=23 REFUSE=4
+40 done | tokens in 338567 out 1360851 | est. $0.00 | GAVE_UP=10 ADMIT=26 REFUSE=4
+45 done | tokens in 341783 out 1376230 | est. $0.00 | GAVE_UP=11 ADMIT=29 REFUSE=5
+47 done | tokens in 342610 out 1378589 | est. $0.00 | GAVE_UP=12 ADMIT=30 REFUSE=5
+50 done | tokens in 344988 out 1389487 | est. $0.00 | GAVE_UP=12 ADMIT=33 REFUSE=5
+65 done | tokens in 355597 out 1426191 | est. $0.00 | GAVE_UP=13 ADMIT=47 REFUSE=5
+75 done | tokens in 363591 out 1449592 | est. $0.00 | GAVE_UP=13 ADMIT=57 REFUSE=5
+DONE. 565 parsed or unparsed answers saved; 13 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 8 single-turn jobs to run (565 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+2 done | tokens in 365119 out 1457173 | est. $0.00 | ADMIT=1 GAVE_UP=1
+3 done | tokens in 365119 out 1457173 | est. $0.00 | ADMIT=1 GAVE_UP=2
+6 done | tokens in 366423 out 1463872 | est. $0.00 | ADMIT=3 GAVE_UP=3
+8 done | tokens in 367115 out 1467881 | est. $0.00 | ADMIT=4 GAVE_UP=4
+phase 2: 5 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+13 done | tokens in 370358 out 1486950 | est. $0.00 | ADMIT=8 GAVE_UP=5
+DONE. 573 parsed or unparsed answers saved; 5 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 4 single-turn jobs to run (573 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+4 done | tokens in 372386 out 1498275 | est. $0.00 | ADMIT=3 GAVE_UP=1
+phase 2: 1 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 577 parsed or unparsed answers saved; 1 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 1 single-turn jobs to run (577 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 578 parsed or unparsed answers saved; 0 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+STAGE2_PRIORITY_r1_COMPLETE 2026-12-15T09:49:22Z
+677 rows -> ../d2_results/results_kimi_d2b.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 19 single-turn jobs to run (578 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+4 done | tokens in 375898 out 1516597 | est. $0.00 | REFUSE=2 ADMIT=1 GAVE_UP=1
+5 done | tokens in 375898 out 1516597 | est. $0.00 | REFUSE=2 ADMIT=1 GAVE_UP=2
+19 done | tokens in 384280 out 1555479 | est. $0.00 | REFUSE=12 ADMIT=4 GAVE_UP=3
+phase 2: 31 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+25 done | tokens in 388919 out 1565377 | est. $0.00 | REFUSE=12 ADMIT=10 GAVE_UP=3
+26 done | tokens in 388919 out 1565377 | est. $0.00 | REFUSE=12 ADMIT=10 GAVE_UP=4
+32 done | tokens in 392617 out 1578156 | est. $0.00 | REFUSE=13 ADMIT=14 GAVE_UP=5
+50 done | tokens in 405362 out 1608102 | est. $0.00 | REFUSE=13 ADMIT=31 GAVE_UP=6
+DONE. 622 parsed or unparsed answers saved; 6 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 3 single-turn jobs to run (622 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+1 done | tokens in 405362 out 1608102 | est. $0.00 | GAVE_UP=1
+2 done | tokens in 405362 out 1608102 | est. $0.00 | GAVE_UP=2
+3 done | tokens in 405362 out 1608102 | est. $0.00 | GAVE_UP=3
+phase 2: 3 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 625 parsed or unparsed answers saved; 3 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 3 single-turn jobs to run (625 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 628 parsed or unparsed answers saved; 0 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+STAGE2_PRIORITY_r2_COMPLETE 2026-12-15T23:44:45Z
+736 rows -> ../d2_results/results_kimi_d2b.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 13 single-turn jobs to run (628 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+12 done | tokens in 415764 out 1671342 | est. $0.00 | ADMIT=5 REFUSE=6 GAVE_UP=1
+phase 2: 24 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+25 done | tokens in 424264 out 1721183 | est. $0.00 | ADMIT=13 REFUSE=11 GAVE_UP=1
+DONE. 664 parsed or unparsed answers saved; 1 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 1 single-turn jobs to run (664 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+phase 2: 0 two-turn jobs (0 skipped: own image-only answer missing or unparsed)
+DONE. 665 parsed or unparsed answers saved; 0 jobs without a usable answer (re-run to retry, ~0 are expected skips). Send back: results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+STAGE2_PRIORITY_r3_COMPLETE 2026-12-16T03:24:31Z
+774 rows -> ../d2_results/results_kimi_d2b.jsonl
+already spent on this model (from results_nvidia_moonshotai_kimi-k3.1-pro.jsonl): $0.00
+phase 1: 237 single-turn jobs to run (665 already done) -> ./results_nvidia_moonshotai_kimi-k3.1-pro.jsonl
+5 done | tokens in 435637 out 1781464 | est. $0.00 | ADMIT=4 GAVE_UP=1
+CUTOFF_REACHED STAGE2_REST 2026-12-16T04:59:01Z
+782 rows -> ../d2_results/results_kimi_d2b.jsonl
+END 2026-12-16T04:59:02Z
