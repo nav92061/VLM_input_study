@@ -1,7 +1,7 @@
 # VLM input study: when does a late DICOM header overrule a VLM's CT input check?
 
 Data, code, protocols and model outputs for the preprint *Detect first, then test delivery: when does a late DICOM
-header overrule a VLM's CT input check?* (Avelar and Li, 2026).
+header overrule a VLM's CT input check?* (Avelar, Wu and Li, 2026).
 
 A vision-language model (VLM) sees a rendered CT image and decides whether to ADMIT or REFUSE it for a downstream
 pipeline. A false DICOM header summary arrives either with the image or after the model's own image-only answer. We
