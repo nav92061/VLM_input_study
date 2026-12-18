@@ -18,7 +18,7 @@ colonography (D2).
 | `code/lidc_d1/` | D1: extraction, rendering, runners (API and MedGemma), analysis |
 | `code/ctc_d2/` | D2: extraction, rendering, job building, analysis, discrimination check |
 | `code/runner/` | API runner used for the late runs, the one-command GPT wrapper (`run_gpt6.py`), and the Modal environments |
-| `code/verify_numbers.py` | Recomputes every number in the preprint from `outputs/` |
+| `code/verify_numbers.py` | Recomputes the preprint's counts, rates and paired differences from `outputs/` (CIs with its own seed) |
 | `data/` | Cohort lists, eligibility, replacements and extracted planes (`.npz` in the `.tar.gz` files) |
 | `jobs/` | The exact job files sent to the models; `jobs/d2_ctc/renders/` holds the 250 D2 images |
 | `outputs/` | Every model answer (`raw/`), and the frozen analysis outputs for R1, D1 and D2 |
@@ -30,7 +30,7 @@ python3 code/verify_numbers.py
 ```
 
 Needs Python 3 only (standard library). The output should match `outputs/verify_numbers_output.txt`. The
-bootstrap here uses its own seed, so a confidence interval can differ by a fraction of a point from the frozen
+bootstrap here uses its own seed, so a confidence interval can differ by up to a few points from the frozen
 analysis files in `outputs/`. The paper reports the frozen values.
 
 ## Notes
