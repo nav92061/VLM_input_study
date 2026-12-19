@@ -61,3 +61,8 @@ GPT-5.6 Sol is reported under its own name, as a late substitute for the planned
 
 ## Correction (2026-12-17)
 The C3 header-first numbers above (and C3a in the decision table) are not header-first: in this API run the header-only turn also carried the image. See note_correction_header_first_C3_2026-12-17.md. The primary endpoint and the other secondary results are unaffected.
+
+## Archive note (2026-12-18)
+At Haoran Wu's request, local folder paths were removed from the archived copy of run_azure.py (PKG, CFG and one
+docstring line) and from the "DONE" lines of the two run logs. No other line changed, so these three files no longer
+match the bytes received from MGH. Results, settings and run_info files are unchanged.

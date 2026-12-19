@@ -51,7 +51,8 @@ analysis files in `outputs/`. The paper reports the frozen values.
   `stage2/` are the files returned by MGH; `stage2/run_azure.py` is the wrapper used there: it loads the unchanged
   `code/runner/run_frontier.py` and only switches the endpoint and authentication to Azure (it is kept as a record and
   needs MGH's configuration to run). `analysis/` holds the converted results and the outputs of
-  `code/ctc_d2/stage1_check_d2.py` and `analyze_d2b_partial.py`. Local folder paths in the logs are shortened to `~`.
+  `code/ctc_d2/stage1_check_d2.py` and `analyze_d2b_partial.py`. Local folder paths in
+  `run_azure.py` and the two logs were replaced with placeholders or removed on 2026-12-18; nothing else was changed.
 - **Correction (2026-12-17):** in the API runs of D2 (Kimi, Mistral, GPT-5.6; jobs converted by
   `code/ctc_d2/build_gpt6_package_v3.py`), the header-only job (`A9_false_header_only` / C3a) was sent with the image,
   so their C3a and C3 (header-first) results do not test header-first delivery. Nemotron and MedGemma (D1, D2) are not
