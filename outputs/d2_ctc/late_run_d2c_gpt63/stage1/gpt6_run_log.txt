@@ -1,0 +1,5 @@
+[2026-12-19T03:44:33+00:00] Quick test: 20 calls
+[2026-12-19T03:44:33+00:00] RUN --provider azure --model gpt-6.3-astra --tier 1 --max-tokens 16384 --no-temperature --conditions image_only --limit 20
+[2026-12-19T03:44:50+00:00] Quick test OK: 20 answers.
+[2026-12-19T03:44:50+00:00] Stage 1: 250 image-only calls (pass 1)
+[2026-12-19T03:44:50+00:00] RUN --provider azure --model gpt-6.3-astra --tier 1 --max-tokens 16384 --no-temperature --conditions image_only

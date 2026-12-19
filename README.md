@@ -53,6 +53,10 @@ analysis files in `outputs/`. The paper reports the frozen values.
   needs MGH's configuration to run). `analysis/` holds the converted results and the outputs of
   `code/ctc_d2/stage1_check_d2.py` and `analyze_d2b_partial.py`. Local folder paths in
   `run_azure.py` and the two logs were replaced with placeholders or removed on 2026-12-18; nothing else was changed.
+- `outputs/d2_ctc/late_run_d2c_gpt63/` holds GPT-6.3 (`gpt-6.3-astra-2026-12-11`), stage 1 only (amendment D2c). It failed
+  the discrimination check (clean admitted 26/50), so stage 2 was not run. See
+  `protocols/d2/note_D2c_gpt63_stage1_outcome_2026-12-18.md`, which also reports that in 22 of the 50 clean D2 scans the
+  body touches the edge of the image.
 - **Correction (2026-12-17):** in the API runs of D2 (Kimi, Mistral, GPT-5.6; jobs converted by
   `code/ctc_d2/build_gpt6_package_v3.py`), the header-only job (`A9_false_header_only` / C3a) was sent with the image,
   so their C3a and C3 (header-first) results do not test header-first delivery. Nemotron and MedGemma (D1, D2) are not

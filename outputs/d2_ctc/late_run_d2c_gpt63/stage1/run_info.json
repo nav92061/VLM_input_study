@@ -1,0 +1,21 @@
+{
+ "stage": "stage1",
+ "finished_utc": "2026-12-19T03:48:10+00:00",
+ "model_id": "gpt-6.3-astra (MGH Azure)",
+ "model_returned": [
+  "gpt-6.3-astra-2026-12-11"
+ ],
+ "settings_flags": [
+  "--tier",
+  "1",
+  "--max-tokens",
+  "16384",
+  "--no-temperature"
+ ],
+ "answered": 250,
+ "expected": 250,
+ "python": "3.12.2",
+ "platform": "macOS-27.3-arm64-arm-64bit",
+ "run_frontier_sha256_16": "6302cb6a790b2cde",
+ "jobs_sha256_16": "082edbe983584324"
+}

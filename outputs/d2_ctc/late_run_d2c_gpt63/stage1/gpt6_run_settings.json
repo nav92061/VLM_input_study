@@ -1,0 +1,11 @@
+{
+ "provider": "azure",
+ "model": "gpt-6.3-astra",
+ "flags": [
+  "--tier",
+  "1",
+  "--max-tokens",
+  "16384",
+  "--no-temperature"
+ ]
+}
